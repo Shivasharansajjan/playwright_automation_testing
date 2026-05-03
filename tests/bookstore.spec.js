@@ -8,7 +8,7 @@ async function dismissAds(page) {
     document.querySelectorAll('footer').forEach(el => el.style.pointerEvents = 'none');
   });
 }
-hhhh
+
 async function safeClick(page, locator) {
   try {
     await locator.click({ timeout: 5000 });
