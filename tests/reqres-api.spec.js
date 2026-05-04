@@ -4,7 +4,6 @@ const BASE_URL = 'https://reqres.in/api/collections/notes/records';
 const PROJECT_ID = '824';
 const API_KEY = 'pro_1b1cf14081fecce73602f4f252be77fa8ab194a1e46d88df';
 const TOKEN = 'pub_a000df3c8c41b02e32a8150f4b0cc970cf947ca7259ee293cab78452a279a0d3';
-
 const HEADERS = {
   'Content-Type': 'application/json',
   'x-api-key': API_KEY,
